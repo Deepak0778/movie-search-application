@@ -1,0 +1,140 @@
+*{
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+.card-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+.movie-card{
+    background:#0B1339;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    color: aliceblue;
+
+}
+.movieImg{
+    width: 100%;  
+    object-fit: cover;
+    border-radius: 10px;
+    height: 400px;
+    display: block;
+   
+}
+h3{
+    font-weight: 600;
+}
+.details-btn {
+  margin-top: 12px;
+  margin-bottom: 15px;
+  padding: 14px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #3b82f6;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.details-btn:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+.details-btn {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.details-container {
+  padding: 20px;
+}
+
+.details-card {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+  border-radius: 12px;
+  background: #0B1339;
+  color: aliceblue;
+  text-align: left;
+}
+
+.details-poster {
+  width: 300px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.details-content h1 {
+  margin-top: 0;
+}
+
+.details-meta {
+  color: #93c5fd;
+}
+
+.details-plot {
+  line-height: 1.7;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .details-card {
+    grid-template-columns: 1fr;
+  }
+
+  .details-poster {
+    width: 100%;
+    max-height: 450px;
+  }
+}
+
+
+/* .details-btn:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+} */
+/* Tablet screens */
+@media (max-width: 900px){
+  .card-container{
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .movieImg{
+    height: 350px;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 600px){
+  .card-container{
+    grid-template-columns: 1fr;
+  }
+
+  .movieImg{
+    height: 300px;
+  }
+
+  .details-btn{
+    padding: 12px;
+    font-size: 14px;
+  }
+}
